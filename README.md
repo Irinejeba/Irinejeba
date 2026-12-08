@@ -6,7 +6,7 @@
 
 **My Projects:**
 - 📘 [Python Functions Cookie Book](https://github.com/Irinejeba/Python-Functions-Cookie-Book)
-- 🤖 [Gen AI Class](https://github.com/Irinejeba/Gen-AI-Class)
+- 🤖 [Advanced Python](https://github.com/Irinejeba/Advanced-Python)
 - 🐍 [TechPanda Python Journey](https://github.com/Irinejeba/TechPanda-Python-Journey)
 
 **Goal:** Building my first AI projects and looking for Gen AI / LLM roles!
