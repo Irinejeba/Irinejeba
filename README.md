@@ -48,15 +48,11 @@ I don't just learn AI — I build it and deploy it LIVE.
 
 ## 📊 GitHub Stats
 
-<div align="center">
+## 📊 GitHub Stats
 
-![Irine's GitHub Stats](https://github-readme-stats.vercel.app/api?username=irinejeba&show_icons=true&theme=radical&hide_border=false&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=irinejeba&layout=compact&theme=radical&hide_border=false)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=irinejeba&theme=radical&hide_border=true)
+<img src="https://github-readme-stats.atarax.dev/api?username=irinejeba&show_icons=true&theme=radical&hide_border=false&count_private=true" alt="Irine's GitHub Stats" height="170" />
 
-</div>
-
----
+<img src="https://github-readme-stats.atarax.dev/api/top-langs/?username=irinejeba&layout=compact&theme=radical&hide_border=false" alt="Top Languages" height="170" />
 
 ## 🎯 Currently
 
