@@ -46,11 +46,6 @@ I don't just learn AI — I build it and deploy it LIVE.
 
 ---
 
-## 📊 GitHub Stats
-<img src="https://github-readme-stats.vercel.app/api?username=irinejeba&show_icons=true&theme=radical&hide_border=false&count_private=true" alt="Irine's GitHub Stats" height="170" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=irinejeba&layout=compact&theme=radical&hide_border=false" alt="Top Languages" height="170" />
-
 ## 🎯 Currently
 
 - 🎓 Gen AI Engineering @ Tech Panda Academy, Chennai
