@@ -9,7 +9,7 @@
 I don't just learn AI — I build it and deploy it LIVE.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://deep-learning-apps.streamlit.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irinejeba)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irinejebac/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irinejeba)
 
 </div>
@@ -50,8 +50,8 @@ I don't just learn AI — I build it and deploy it LIVE.
 
 <div align="center">
 
-![Irine's GitHub Stats](https://github-readme-stats.vercel.app/api?username=irinejeba&show_icons=true&theme=radical&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=irinejeba&layout=compact&theme=radical&hide_border=true)
+![Irine's GitHub Stats](https://github-readme-stats.vercel.app/api?username=irinejeba&show_icons=true&theme=radical&hide_border=false&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=irinejeba&layout=compact&theme=radical&hide_border=false)
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=irinejeba&theme=radical&hide_border=true)
 
 </div>
